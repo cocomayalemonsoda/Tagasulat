@@ -4,6 +4,18 @@
   "items": [
     {
       "date": "2026-12-23",
+      "where": "phone",
+      "title": "App update: your own extra charge codes",
+      "body": "Add up to 2 codes, like SL for Super Lock +₱50, in Settings, Extra charges. Pro and trial. Update from Google Play."
+    },
+    {
+      "date": "2026-12-23",
+      "where": "phone",
+      "title": "App: tap another price while a pin waits",
+      "body": "That buyer gets the new price, and Lock, Grab or Steal stays on top."
+    },
+    {
+      "date": "2026-12-23",
       "where": "pc",
       "title": "v1.2.0: add your own extra charges",
       "body": "Add up to 2 codes of your own, like SL for Super Lock +₱50, beside Lock, Grab and Steal. Pro and trial."
