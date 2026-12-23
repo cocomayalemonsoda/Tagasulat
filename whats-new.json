@@ -3,6 +3,18 @@
   "_the_title_is_all_she_sees": "ON SCREEN THE DASHBOARD RENDERS ONLY: the Phone/PC pill, the TITLE, the link, and the date. It does NOT render body. And .wn-text is overflow:hidden with an ellipsis on a 1.5-line strip, so a long title is CUT OFF, not wrapped — keep titles under about 50 characters. Body is kept as our own record of what the entry was about; write one short sentence, not a paragraph. Only the newest few are shown (WN_MAX in dashboard.html), so an entry further down the list is invisible until newer ones push past it.",
   "items": [
     {
+      "date": "2026-12-23",
+      "where": "pc",
+      "title": "v1.2.0: add your own extra charges",
+      "body": "Add up to 2 codes of your own, like SL for Super Lock +₱50, beside Lock, Grab and Steal. Pro and trial."
+    },
+    {
+      "date": "2026-12-23",
+      "where": "pc",
+      "title": "Quantities stay right after a bad connection",
+      "body": "A mine is saved once even if the internet drops, so a buyer never comes back with extra pieces."
+    },
+    {
       "date": "2026-12-17",
       "where": "phone",
       "title": "Mimasaur is on Google Play",
