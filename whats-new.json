@@ -3,6 +3,26 @@
   "_the_title_is_all_she_sees": "ON SCREEN THE DASHBOARD RENDERS ONLY: the Phone/PC pill, the TITLE, the link, and the date. It does NOT render body. And .wn-text is overflow:hidden with an ellipsis on a 1.5-line strip, so a long title is CUT OFF, not wrapped — keep titles under about 50 characters. Body is kept as our own record of what the entry was about; write one short sentence, not a paragraph. Only the newest few are shown (WN_MAX in dashboard.html), so an entry further down the list is invisible until newer ones push past it.",
   "items": [
     {
+      "date": "2026-12-25",
+      "where": "pc",
+      "title": "v1.2.1: record a buyer's direct payment",
+      "body": "Right-click a buyer and press Record payment. The card shows what is left, and it follows the buyer to your next live. Pro and trial."
+    },
+    {
+      "date": "2026-12-25",
+      "where": "web",
+      "title": "Record a buyer's direct payment",
+      "body": "Press Record payment on the buyer's card. A buyer who paid but has no order after 2 days moves to Keep. Pro and trial."
+    },
+    {
+      "date": "2026-12-25",
+      "where": "web",
+      "title": "The app guides now have videos",
+      "body": "Short lessons for the phone app, from your first live to Sweldo.",
+      "link": "howto/index.html",
+      "link_label": "Watch →"
+    },
+    {
       "date": "2026-12-23",
       "where": "phone",
       "title": "App update: your own extra charge codes",
